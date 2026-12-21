@@ -11,15 +11,15 @@ export default {
       },
       colors: {
         brand: {
-          primary: '#0B2447',
-          'primary-dark': '#081a35',
-          dark: '#040F1F',
-          deep: '#06172f',
-          tint: '#E8EEF7',
+          primary: '#09394B',
+          'primary-dark': '#062B3A',
+          dark: '#041F2A',
+          deep: '#072D3B',
+          tint: '#E9F7FA',
         },
         ink: {
-          DEFAULT: '#0F172A',
-          muted: '#475569',
+          DEFAULT: '#142F3A',
+          muted: '#526A75',
         },
         success: { DEFAULT: '#16A34A', tint: '#DCFCE7' },
         warning: { DEFAULT: '#D97706', tint: '#FEF3C7' },
@@ -47,9 +47,10 @@ export default {
           foreground: 'hsl(var(--muted-foreground))',
         },
         accent: {
-          DEFAULT: '#FF7B00',
-          dark: '#E06A00',
-          tint: '#FFF1E3',
+          DEFAULT: '#54E5D2',
+          dark: '#005A60',
+          tint: '#E2FAF6',
+          button: '#006D70',
           foreground: 'hsl(var(--accent-foreground))',
         },
         destructive: {

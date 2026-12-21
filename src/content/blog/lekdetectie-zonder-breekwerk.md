@@ -1,26 +1,49 @@
 ---
-title: "Lekkage zoeken zonder onnodig breekwerk: hoe werkt dat?"
-description: "Waarom eerst meten vaak beter is dan gaten slaan, en welke technieken we gebruiken om een lekkage op te sporen."
+title: "Hoe wordt een verborgen lekkage in de badkamer onderzocht?"
+description: "Vocht achter de badkamertegels of een nat plafond bij de buren: zo loopt een badkamerlekkage-onderzoek, van eerste signalen tot technisch rapport."
 pubDate: 2025-01-15
 heroImage: "/images/hero-rotterdam.jpg"
-heroAlt: "Traditionele Nederlandse woningen in een rij"
+heroAlt: "Woningen in een Nederlandse straat, geschikt voor lekdetectieonderzoek"
 ---
 
-Een natte plek op het plafond of een vochtige muur. U wilt weten waar het lek zit, maar de meeste mensen beginnen met slopen. Dat is kostbaar, en het levert niet altijd de juiste plek op.
+Een vochtplek naast de douche, een plafond bij de benedenburen dat verkleurt of een muur die nat wordt zonder duidelijke reden. Een badkamerlekkage kondigt zich zelden luid aan. In dit artikel leest u hoe een specialist zo\u2019n verborgen lekkage onderzoekt, en waarom er eerst wordt gemeten voordat er ergens wordt gesloopt.
 
-## Eerst meten, dan openen
+## Mogelijke signalen van een badkamerlekkage
 
-Bij niet-destructieve lekdetectie gebruiken we meetapparatuur om de bron te vinden voordat er iets wordt opengebroken. Zo kunnen we gericht werken en blijft de schade aan uw woning beperkt.
+De meest herkenbare signalen zijn een vochtplek die terugkeert na het douchen, tegels of kitnaden die loslaten, een muffe geur die niet verdwijnt en schimmel in de hoeken van de badkamer. Ook signalen buiten de badkamer zelf horen erbij: een plafondverkleuring beneden, een plint die donker aanloopt of een vloer die op één plek anders aanvoelt.
 
-## Welke technieken gebruiken we?
+## Leidingwater of afvoerwater: dat verschil is bepalend
 
-- **Infrarood**: laat temperatuurverschillen zien die passen bij vocht.
-- **Traceergas**: helpt bij het opsporen van lekkende leidingen onder de vloer of in de wand.
-- **Ultrasone metingen**: maken geluid van ontsnappend water of gas hoorbaar.
-- **Endoscopie**: kijkt in moeilijk bereikbare holtes en leidingen.
+Het belangrijkste onderscheid in een badkamer is dat tussen water dat onder druk staat en water dat wegloopt. Leidingwater staat continu onder druk, ook als u niet doucht. Een lekkage in een waterleiding of inbouwkraan geeft daarom vocht die de hele dag door blijft toenemen. Afvoerwater loopt alleen weg tijdens gebruik. Een lekkage in de douchegoot, het sifon of de afvoerleiding manifesteert zich vooral tijdens of vlak na het douchen.
 
-## Wat krijgt u van ons?
+Daarom is de eerste vraag die een specialist stelt meestal: wanneer wordt de plek nat? Wordt de plek ook nat als u dagen niet doucht, dan denkt het onderzoek aan de leidingen. Wordt de plek alleen na gebruik nat, dan ligt de aandacht eerst bij de afvoer en de afdichtingen.
 
-Na het onderzoek ontvangt u een rapport met de bevindingen, de meetresultaten en een advies. Dat rapport is bruikbaar voor uw verzekeraar en voor een aannemer die het herstel uitvoert.
+## Onderzoek rondom douche en bad
 
-Twijfelt u over een vochtplek of een lekkage? [Neem contact met ons op](/contact) voor een vrijblijvend gesprek.
+Het onderzoek start bij de meest waarschijnlijke plekken: de douchegoot, het sifon, de kitnaden langs bad en douchebak en de aansluitingen van de kranen. Daarna breidt het onderzoek uit naar wat erachter ligt. Met een drukproef op de waterleidingen laten we zien of er onder druk verlies is, en met vochtmeting van tegelwerk en vloer volgen we het patroon van het vocht.
+
+## Vochtmetingen maken het patroon zichtbaar
+
+Een vochtmeting meet hoe vochtig een bouwdeel is en wordt op meerdere punten herhaald: op de plek van de vlek, eromheen en eronder. Zo ontstaat een beeld van hoe het vocht zich heeft verspreid. Bij [muren en plafonds](/diensten/muren-plafonds) is dat patroon vaak de belangrijkste aanwijzing, omdat water door bouwdelen heen reist voordat het zichtbaar wordt.
+
+## De keuze van onderzoeksmethoden
+
+Welke techniek we inzetten hangt af van de vermoedelijke oorzaak. [Infrarood](/diensten/warmteverlies-tocht-inspectie) laat temperatuurverschillen zien die vocht verraden, een drukproef bevestigt of een [waterleiding](/diensten/waterleidingen) verlies vertoont, en [traceergas](/diensten/vloerleidingwerk-inspectie) wijst een lek onder de vloer exact aan. Voor [afvoeren en sifons](/diensten/sifons-afvoerleidingen) combineren we vochtmeting met de momenten waarop het water wordt afgevoerd. Vaak zijn twee of drie methoden nodig om het onderscheid objectief te maken.
+
+## Schade bij de benedenburen
+
+Loopt het water onder de badkamervloer weg, dan ontdekt vaak eerst de benedenbuur de schade als verkleuring op het plafond. In zo\u2019n situatie onderzoeken wij vanuit meerdere woningen als dat mogelijk is: de badkamer erboven en het plafond eronder samen. De fotodocumentatie uit het onderzoek is bruikbaar bij de afhandeling tussen beide partijen en met de verzekeraar.
+
+## Een herkenbare voorbeeldsituatie
+
+Stel: een gezin merkt dat de plafondvlek in de woonkamer groot wordt, maar alleen op dagen dat er gedoucht is. De badkamer zelf ziet er netjes uit, de kit is vorig jaar vernieuwd. Het onderzoek laat zien dat de vochtwaarden in de badkamervloer rond de douchegoot het hoogst zijn, terwijl de drukproef op de leidingen geen verlies laat zien. De conclusie: de afvoer onder de goot lekt en het water loopt via de vloerconstructie naar beneden. Het herstel is daarmee beperkt tot één plek, in plaats van een hele badkamer.
+
+## Praktische voorbereiding van het onderzoek
+
+U kunt het onderzoek zelf goed voorbereiden. Maak foto\u2019s van de plek op verschillende momenten, noteer wanneer het vocht verschijnt en verdwijnt, en houd de laatste waterrekeningen bij de hand. Bij schade bij de buren helpt het als ook die ruimte toegankelijk is tijdens het bezoek.
+
+## Technische rapportage als afsluiting
+
+Het onderzoek eindigt met een technisch rapport: de bevindingen, de meetresultaten, de vastgestelde oorzaak en een advies voor het herstel. Meer over dit proces leest u op de pagina over [badkamerlekkage](/diensten/badkamerlekkage) opsporen.
+
+Twijfelt u over een vochtplek in of rond uw badkamer? [Vraag een onderzoek aan](/contact) of wijs de plek aan op de woning op onze homepage.

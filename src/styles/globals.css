@@ -70,12 +70,12 @@
 }
 
 :root {
-  --brand: #0B2447;
-  --brand-dark: #040F1F;
-  --brand-deep: #06172f;
-  --brand-tint: #E8EEF7;
-  --text-dark: #0F172A;
-  --text-muted: #475569;
+  --brand: #09394B;
+  --brand-dark: #041F2A;
+  --brand-deep: #072D3B;
+  --brand-tint: #E9F7FA;
+  --text-dark: #142F3A;
+  --text-muted: #526A75;
 }
 
 .blog-inline-img {

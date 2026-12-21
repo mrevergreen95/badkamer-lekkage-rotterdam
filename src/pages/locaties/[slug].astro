@@ -2,7 +2,7 @@
 import ServicePageLayout from '@/layouts/ServicePageLayout.astro';
 import Icon from '@/components/Icon.astro';
 import ContentSections from '@/components/ContentSections.astro';
-import { company, locations, services } from '@/lib/data';
+import { company, locations, locationSeo, services } from '@/lib/data';
 import { locationContent } from '@/lib/content/locations';
 
 const companyName = company.name;
@@ -13,12 +13,13 @@ export function getStaticPaths() {
 
 const { location } = Astro.props;
 const content = locationContent[location.slug];
+const seo = locationSeo[location.slug];
 const popularServices = services.filter((service) => ['algemene-waterlekkage', 'badkamerlekkage', 'daklekkages', 'verwarming-vloerverwarming', 'spouwmuurlekkage', 'gaslek-detectie'].includes(service.slug));
 ---
 
 <ServicePageLayout
-  title={`Lekdetectie ${location.name} | ${companyName}`}
-  description={`Lekdetectie in ${location.name} zonder onnodig breekwerk. Vast tarief van €395,- excl. btw, inclusief erkend verzekeringsrapport.`}
+  title={seo?.seoTitle ?? `Lekdetectie ${location.name} | ${companyName}`}
+  description={seo?.seoDescription ?? `Lekdetectie in ${location.name} zonder onnodig breekwerk. Vast tarief van €395,- excl. btw, inclusief erkend verzekeringsrapport.`}
   eyebrow="Werkgebied"
   h1={`Lekdetectie in ${location.name}`}
   intro={location.intro}

@@ -4,43 +4,43 @@ export const gevelContent: Record<string, PageContent> = {
   'kozijnen-gevel': {
     sections: [
       {
-        title: 'Water langs kozijnen en de gevel',
+        title: 'De zwakste plek zit tussen kozijn en muur',
         paragraphs: [
-          'Water dat langs een kozijn of door de gevel naar binnen trekt, is vaak moeilijk te herkennen. De aansluiting tussen kozijn en metselwerk is een van de kwetsbaarste plekken van het gebouw. Door verouderde kit, een vervormd kozijn of een gebrekkige afdichting kan regen in de spouw of langs de binnenkant van het kozijn lopen.',
-          'Een vochtplek rond het raam, een zwart randje langs de kozijnhoek of schimmel op de vensterbank zijn vaak de eerste signalen. Het water zit dan meestal al een stuk dieper in de constructie.',
+          'De aansluiting van een kozijn op het metselwerk is een van de meest kwetsbare overgangen van een woning. Verouderde kit, een verzakt kozijn of een gebrekkig aangebrachte afdichting geeft regenwater de kans om langs het hout of kunststof de spouw in te lopen. Van daaruit verspreidt het vocht zich onzichtbaar verder.',
+          'De eerste signalen zijn subtiel: een vochtplek rond het raam, een donker randje langs de kozijnhoek of schimmel op de vensterbank. Op dat moment zit het water vaak al dieper in de constructie dan de plek doet vermoeden. Snel onderzoek voorkomt dat het hele kozijn en de omliggende muur worden aangetast.',
         ],
       },
       {
-        title: 'Controle van aansluitingen en afdichtingen',
+        title: 'Aansluitingen en afdichtingen meten',
         paragraphs: [
-          'Wij controleren de aansluitingen van kozijnen op het metselwerk, de afdichtingen en de dorpels. Met vochtmeting en een infraroodbeeld zien we of het vocht vanuit de gevel of vanuit het kozijn komt. Zo weet u of alleen de afdichting aan vervanging toe is of dat er meer speelt.',
+          'Wij controleren de kitnaden, dorpels en de aansluitingen van kozijnen op het metselwerk. Met vochtmeting rond de gevelopening en een infraroodbeeld bepalen we of het vocht vanuit de gevel komt of langs het kozijn binnendringt. Op basis daarvan kunt u zien of vernieuwen van de afdichting volstaat of dat er meer speelt.',
         ],
         bullets: [
           'Controle van kitnaden en afdichtingen rond kozijnen',
-          'Inspectie van dorpels en onderkanten',
-          'Vochtmeting in de muur rondom het kozijn',
-          'Infraroodbeeld van de gevelopening',
+          'Inspectie van dorpels en onderranden',
+          'Vochtmeting in de muur rondom de gevelopening',
+          'Infraroodbeeld van de gevel en het kozijn',
         ],
       },
       {
-        title: 'Wat dit voor het herstel betekent',
+        title: 'Gericht afdichten in plaats van vervangen',
         paragraphs: [
-          'Met een duidelijk rapport kan een vakman gericht de juiste afdichting aanbrengen. Dat voorkomt dat er onnodig de hele gevel wordt opengebroken en dat het vocht achter het kozijn blijft zitten.',
+          'Met het rapport weet de vakman of een nieuwe afdichting voldoet of dat het kozijn zelf verzakt of beschadigd is. Dat voorkomt dat een compleet kozijn wordt vervangen terwijl alleen de kitnaden het begeven, of andersom.',
         ],
       },
     ],
     faqs: [
       {
-        question: 'Kan slechte kit een lekkage veroorzaken?',
-        answer: 'Ja. Verouderde of gebarsten kit laat water door naar de constructie. Vaak is dat een van de meest voorkomende oorzaken bij kozijnen.',
+        question: 'Kan verouderde kit een lekkage veroorzaken?',
+        answer: 'Ja, en het is een van de meest voorkomende oorzaken bij kozijnen. Kit hardt uit, schiet in en laat los. Daarna loopt regenwater langs de aansluiting de constructie in. Vernieuwen van de kit lost het dan op, mits de meting dat bevestigt.',
       },
       {
-        question: 'Hoe weet ik of het kozijn of de gevel lekt?',
-        answer: 'Een vochtmeting en een infraroodbeeld geven hier duidelijkheid. Het rapport laat zien waar het water precies binnenkomt.',
+        question: 'Is het kozijn de oorzaak of de gevel?',
+        answer: 'Dat is van buitenaf niet te zien. Met vochtmeting rond de opening en een infraroodbeeld bepalen wij waar het water binnenkomt: langs het kozijn of door de gevel zelf.',
       },
       {
-        question: 'Moet ik het kozijn vervangen?',
-        answer: 'Niet per se. Vaak is een goede afdichting voldoende. Het onderzoek laat zien of het kozijn zelf vervormd of beschadigd is.',
+        question: 'Moet ik alle kozijnen vervangen?',
+        answer: 'Niet noodzakelijk. Vaak volstaat vernieuwen van de afdichting. Alleen als het kozijn zelf verzakt of beschadigd is, is vervanging de betere optie. Het onderzoek laat zien welke situatie hier speelt.',
       },
     ],
   },
@@ -48,43 +48,43 @@ export const gevelContent: Record<string, PageContent> = {
   'muren-voegen': {
     sections: [
       {
-        title: 'Verweerde voegen als oorzaak van vocht',
+        title: 'Verweerd voegwerk laat de regen naar binnen',
         paragraphs: [
-          'Voegwerk beschermt het metselwerk tegen regen. Na jaren van weer en wind verweren voegen, worden ze poreus of scheuren ze. Het water dringt dan door de muur heen en verschijnt als een doorlopende vochtplek aan de binnenkant. Dit gebeurt vooral op de luwte- en windkant van het huis.',
-          'Ook onjuist uitgevoerd voegwerk of een verkeerd gekozen mortel kan de muur vochtiger maken. Dat merkt u soms pas na een regenachtige winter.',
+          'Voegwerk is de waterkerende laag van het metselwerk. Na jaren van wind en regen verweert de mortel: hij wordt poreus, slijt uit of er ontstaan haarscheurtjes. Regenwater dat tegen de gevel slaat trekt dan de muur in en verschijnt aan de binnenzijde als een doorlopende vochtplek. Dit patroon zien we vooral op de weerkant van het huis, waar de regen het hardst op de gevel valt.',
+          'Ook eerder uitgevoerd voegwerk kan de oorzaak zijn: een mortel die niet past bij de steensoort of die te dicht is aangebracht, houdt vocht vast in plaats van het af te voeren. Dat merkt u soms pas in een natte winter, wanneer de muur niet meer kan drogen.',
         ],
       },
       {
-        title: 'Waar het water de muur binnendringt',
+        title: 'Waar trekt het water de muur in',
         paragraphs: [
-          'Wij onderzoeken de muur met vochtmeting en infrarood om te bepalen waar het water de muur binnendringt. Vaak is dat niet op de plek waar de vochtvlek zichtbaar is. Door het voegwerk gericht te controleren vinden we de werkelijke instroompunten.',
+          'Wij meten de muur over de volledige hoogte en breedte om het vochtpatroon in beeld te brengen. Met infrarood zien we welke delen van de gevel vocht vasthouden en hoe dat doorwerkt aan de binnenzijde. Daardoor kunnen we aanwijzen welke gevelvlakken en voegzones daadwerkelijk instroompunten zijn, in plaats van de hele gevel te laten opnieuw te voegen.',
         ],
         bullets: [
           'Vochtmeting over de volledige muurhoogte',
           'Infraroodbeelden van gevel en binnenmuur',
           'Beoordeling van de staat van het voegwerk',
-          'Advies over de juiste voegmortel en methode',
+          'Advies over de juiste voegmortel en werkwijze',
         ],
       },
       {
-        title: 'Gericht herstel in plaats van de hele gevel',
+        title: 'Alleen de zwakke zones laten herstellen',
         paragraphs: [
-          'Met het rapport weet u welke voegen aandacht nodig hebben. Dat maakt het herstel gerichter en voorkomt dat de hele gevel onnodig wordt aangepakt.',
+          'Het rapport benoemt welke voegzones aandacht nodig hebben en met welke mortel. Dat maakt de opdracht voor de voeger gericht en betaalbaar, en voorkomt dat een volledig nieuwe gevelafwerking nodig is terwijl het probleem op twee gevelvlakken zit.',
         ],
       },
     ],
     faqs: [
       {
-        question: 'Hoe herken ik verweerde voegen?',
-        answer: 'Let op voegen die zanderig aanvoelen, uitgesleten zijn, of scheuren vertonen. Ook vochtplekken die na regen terugkomen, kunnen erop wijzen.',
+        question: 'Hoe herken ik verweerd voegwerk zelf?',
+        answer: 'Wrijf met uw vingers over de voegen: zandig feel, uitslijting of zichtbare scheurtjes wijzen op verweringsprocessen. Binnenshuis zien we het vaak als vochtplekken die enkele uren tot dagen na regen terugkeren, vooral op de weerkant.',
       },
       {
-        question: 'Lekt de hele muur of alleen een deel?',
-        answer: 'Vaak alleen een deel. Een vochtmeting over de hele muur laat zien welke delen het meeste vocht vasthouden.',
+        question: 'Lekt de hele gevel of slechts een deel?',
+        answer: 'Vaak slechts een of meerdere gevelvlakken, meestal de weerkant. Een vochtmeting over de hele gevel maakt duidelijk welke delen het meeste vocht vasthouden.',
       },
       {
-        question: 'Kan ik zelf de voegen herstellen?',
-        answer: 'Dat kan, maar alleen als u de oorzaak kent. Herstel zonder meting leidt vaak tot vochtplekken op een andere plek.',
+        question: 'Kan ik het voegwerk zelf laten herstellen zonder meting?',
+        answer: 'Dat kan, maar zonder meting is de kans groot dat op de verkeerde plek wordt gewerkt en de vochtplek terugkeert. Een meting vooraf maakt het herstel gericht en het resultaat blijvend.',
       },
     ],
   },
@@ -92,43 +92,43 @@ export const gevelContent: Record<string, PageContent> = {
   schoorsteeninspectie: {
     sections: [
       {
-        title: 'Lekkende schoorsteen en de gevolgen',
+        title: 'De schoorsteen als vatbaar punt op het dak',
         paragraphs: [
-          'Een lekkende schoorsteen leidt tot vochtschade in de zolder, het plafond en de muur van de schoorsteen. Het water dringt vaak via de voeg tussen schoorsteen en dakvlak, via een beschadigde kap of via scheuren in het metselwerk naar binnen. Daarnaast kan vocht in de schoorsteen de werking van de installatie beïnvloeden.',
-          'Een schoorsteen die vocht vasthoudt, kan ook gevaarlijke situaties veroorzaken, bijvoorbeeld wanneer metselwerk of voegen zijn aangetast. Een inspectie is daarom ook een veiligheidscontrole.',
+          'Een schoorsteen doorbreekt het dakvlak en is daarmee van nature een gevoelige plek. Het water dringt binnen via de aansluiting op het dakvlak, een verschoven of verouderde loodslab, een beschadigde schoorsteenkap of scheuren in het metselwerk zelf. Van daaruit loopt het vocht de zolder op, langs de schoorsteen en soms tot in het plafond van de kamer eronder.',
+          'Daarnaast verdient vocht in een schoorsteen extra aandacht vanwege de veiligheid. Aangetast metselwerk of loszittende onderdelen kunnen de werking van de installatie beïnvloeden. Een inspectie is daarom altijd ook een veiligheidscontrole van de constructie.',
         ],
       },
       {
-        title: 'Inspectie van schoorsteen en aansluitingen',
+        title: 'Wat wij aan de schoorsteen inspecteren',
         paragraphs: [
-          'Wij inspecteren de schoorsteen en de aansluitingen op het dak met vochtmeting en infrarood. Het infraroodbeeld laat zien waar het water in de constructie terechtkomt, en de vochtmeting bevestigt of het lek actief is. Zo weet u of de kap, de loodslab of het metselwerk het probleem is.',
+          'Wij beoordelen de kap, de loodslab en de aansluiting op het dakvlak. Met vochtmeting langs de schoorsteen en op de zolder bepalen we of het vocht actief is en waar het vandaan komt. Een infraroodbeeld van de schoorsteenmuur laat bovendien zien hoe ver het vocht in de constructie is doorgedrongen.',
         ],
         bullets: [
           'Controle van de kap en de afdichting',
-          'Beoordeling van de loodslab en aansluiting op het dak',
-          'Vochtmeting in de zolder en langs de schoorsteen',
+          'Beoordeling van de loodslab en de dakaansluiting',
+          'Vochtmeting op de zolder en langs de schoorsteen',
           'Infraroodbeeld van de schoorsteenmuur',
         ],
       },
       {
-        title: 'Advies voor de veiligheid en het herstel',
+        title: 'Advies voor herstel en veiligheid',
         paragraphs: [
-          'Het rapport geeft u een duidelijk beeld van de staat van de schoorsteen en de benodigde herstelmaatregelen. Voor de installatie zelf verwijzen wij, waar nodig, door naar een erkende installateur.',
+          'Het rapport geeft een duidelijk beeld van de staat van de schoorsteen, de instroomplekken en de benodigde herstelmaatregelen. Voor het onderhoud of herstel van de installatie zelf verwijzen wij, waar nodig, door naar een erkende installateur.',
         ],
       },
     ],
     faqs: [
       {
-        question: 'Hoe merk ik dat mijn schoorsteen lekt?',
-        answer: 'Vlekken op het plafond van de zolder, vochtige plekken langs de schoorsteen of loszittend stucwerk zijn vaak de eerste tekenen.',
+        question: 'Aan welke signalen herken ik een lekkende schoorsteen?',
+        answer: 'Vochtplekken op het plafond of de zoldervloer langs de schoorsteen, een muffe geur bij de schouw of loslatend stucwerk op de schoorsteenmuur zijn de gebruikelijke tekenen. Na een regenperiode worden ze meestal duidelijker.',
       },
       {
-        question: 'Is een schoorsteeninspectie ook een veiligheidscheck?',
-        answer: 'Het onderzoek richt zich op lekkage en vocht. Wij signaleren ook zichtbare beschadigingen, maar voor de installatie verwijzen wij waar nodig door naar een erkende installateur.',
+        question: 'Is een schoorsteeninspectie ook een veiligheidscontrole?',
+        answer: 'Het onderzoek richt zich primair op lekkage en vocht. Wij signaleren zichtbare beschadigingen aan de constructie en verwijzen waar nodig door naar een erkende installateur voor de installatie zelf.',
       },
       {
         question: 'Kan de schoorsteen gewoon worden afgedicht?',
-        answer: 'Vaak is een gerichte afdichting mogelijk. Het advies hangt af van de oorzaak, die wij eerst vaststellen.',
+        answer: 'Vaak is een gerichte afdichting of vernieuwing van de loodslab voldoende. Welke oplossing past, hangt af van de vastgestelde oorzaak en die stellen wij eerst met metingen vast.',
       },
     ],
   },
@@ -136,16 +136,16 @@ export const gevelContent: Record<string, PageContent> = {
   'vensters-deuren': {
     sections: [
       {
-        title: 'Tocht en lekkage rond ramen en deuren',
+        title: 'Tocht en vocht rond openingen hebben vaak dezelfde oorzaak',
         paragraphs: [
-          'Tocht rond ramen en deuren kost energie en zorgt voor koude plekken. Wanneer dezelfde openingen ook vocht doorlaten, ontstaan er vochtplekken bij de aansluiting met de muur. Dat is vaak de afdichting, maar soms de constructie zelf. Verweerde rubbers, een verzakt kozijn of een ondeugdelijke aansluiting kunnen beide problemen veroorzaken.',
-          'Het is lastig om met het blote oog te bepalen wat de oorzaak is. Daarom meten wij liever dan dat we gokken.',
+          'Ramen en deuren zijn de bewegende delen van de gevel. Rubbers harden uit, beslag stelt af en de aansluiting op de muur werkt los. Het gevolg is dubbel: koude lucht komt binnen als tocht en bij regen loopt water langs dezelfde zwakke plekken naar binnen. Beide problemen hebben vaak dezelfde oorzaak, maar vragen soms om een andere oplossing.',
+          'Met het blote oog is niet te bepalen of de afdichting, het rubber of de constructie rond de opening de oorzaak is. Daarom meten wij liever dan dat we gokken.',
         ],
       },
       {
-        title: 'Thermografie en vochtmeting',
+        title: 'Thermografie en vochtmeting rond de opening',
         paragraphs: [
-          'Met thermografie maken wij zichtbaar waar warmte ontsnapt en waar koude lucht binnenkomt. Dat laat ook zien waar vocht zich ophoopt rond de opening. Met vochtmeting bevestigen we welke aansluitingen lekken en of het probleem actief is.',
+          'Met thermografie maken wij zichtbaar waar warmte ontsnapt en waar koude lucht binnenkomt. Het warmtebeeld laat bovendien zien waar vocht zich rond de opening ophoopt, omdat vochtige delen anders afkoelen. Met vochtmeting bevestigen we vervolgens welke aansluitingen water doorlaten en of het probleem actief is.',
         ],
         bullets: [
           'Thermografische inspectie van ramen en deuren',
@@ -155,24 +155,24 @@ export const gevelContent: Record<string, PageContent> = {
         ],
       },
       {
-        title: 'Bepaal of afdichting of constructie het probleem is',
+        title: 'Afdichting vernieuwen of constructie aanpassen',
         paragraphs: [
-          'Met het rapport weet u of een nieuwe afdichting of rubber voldoende is, of dat de constructie rond het kozijn aanpassing nodig heeft. Dat geeft u een helder beeld van wat de meest efficiënte oplossing is.',
+          'Het rapport laat zien of nieuwe rubbers of een vernieuwde afdichting volstaan, of dat de constructie rond de opening aanpassing nodig heeft. Zo kiest u de meest efficiënte oplossing in plaats van de duurste.',
         ],
       },
     ],
     faqs: [
       {
-        question: 'Is tocht altijd een lekkage?',
-        answer: 'Nee. Tocht kan ook door slijtage van rubbers of onvoldoende afdichting ontstaan. Vocht is wel een teken dat er water binnenkomt en dat het onderzoek de moeite waard is.',
+        question: 'Is tocht rond de deur altijd een lekkage?',
+        answer: 'Nee. Tocht ontstaat meestal door uitgedroogde rubbers of een af te stellen beslag. Vocht bij dezelfde opening is wél een teken dat er water binnendringt, en dan is onderzoek verstandig.',
       },
       {
-        question: 'Helpt een nieuw raam altijd tegen vocht?',
-        answer: 'Niet altijd. Als de aansluiting met de muur het probleem is, lost een nieuw raam dat op zichzelf niet op. Een meting maakt dit duidelijk.',
+        question: 'Helpt een nieuw raam tegen het vocht?',
+        answer: 'Niet automatisch. Als de aansluiting op de muur het probleem is, gaat het vocht langs het nieuwe raam verder. Een meting maakt duidelijk of het raam, de afdichting of de constructie de oorzaak is.',
       },
       {
-        question: 'Kan thermografie ook voor energieverlies worden gebruikt?',
-        answer: 'Ja. Thermografie laat zien waar warmte ontsnapt, wat handig is bij vocht, koude plekken en hoge energierekeningen.',
+        question: 'Kan thermografie ook warmteverlies aantonen?',
+        answer: 'Ja, dat is juist de kracht van de methode. Het warmtebeeld laat zien waar warmte ontsnapt en tocht binnenkomt, wat waardevol is bij hoge energierekeningen en koude plekken naast de vochtproblemen.',
       },
     ],
   },

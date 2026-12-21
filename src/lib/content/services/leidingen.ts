@@ -4,43 +4,43 @@ export const leidingenContent: Record<string, PageContent> = {
   'gaslek-detectie': {
     sections: [
       {
-        title: 'Vermoedt u een gaslek? Handel eerst veilig',
+        title: 'Vermoedt u gaslucht? Handel eerst veilig',
         paragraphs: [
-          'Ruikt u gas, hoor u een sissend geluid of voelt u een onverklaarbare hoofdpijn of misselijkheid? Verlaat dan direct de woning, open geen schakelaars of vuur, en bel 112 vanaf een veilige plek. Daarna kan de storingsdienst van uw netbeheerder de situatie veilig maken.',
-          'Pas wanneer de situatie veilig is, kunnen wij het onderzoek starten. Wij zoeken met gevoelige meetapparatuur naar de plek waar het gas ontsnapt, zodat de herstelling gericht kan plaatsvinden.',
+          'Ruikt u gas, hoort u een sissend geluid bij een leiding of voelt u zich onwel zonder duidelijke reden? Verlaat dan direct de woning, gebruik geen schakelaars, open vlam of elektronische apparatuur en bel 112 vanaf een veilige plek buiten. De storingsdienst van uw netbeheerder maakt de situatie eerst veilig.',
+          'Pas wanneer de situatie officieel veilig is verklaard, start het technische onderzoek. Wij meten dan met gevoelige gasdetectieapparatuur waar het gas precies ontsnapt, zodat het herstel door een erkende installateur gericht kan plaatsvinden.',
         ],
       },
       {
-        title: 'Onderzoek naar de bron van het gas',
+        title: 'Onderzoek langs leidingen en aansluitpunten',
         paragraphs: [
-          'Met gasdetectieapparatuur meten wij langs leidingen, aansluitingen en installaties. Zo vinden we lekkende verbindingen die met het blote oog niet te zien zijn. Het onderzoek richt zich op de gasleiding in het pand en de aansluitingen op de installaties.',
+          'Wij meten langs het gasleidingtracé in het pand, bij alle verbindingen en aansluitpunten en rond de aangesloten apparaten. Kleine lekkages op verbindingen zijn met het blote oog niet te zien, maar met detectieapparatuur wel aan te wijzen. De bevindingen leggen wij vast in een rapport.',
         ],
         bullets: [
-          'Meting met gevoelige gasdetectie langs de leidingen',
+          'Meting met gevoelige gasdetectie langs het leidingtracé',
           'Controle van verbindingen en aansluitpunten',
-          'Onderzoek van apparaten zoals de cv-ketel en het fornuis',
+          'Onderzoek rond aangesloten apparaten zoals de cv-ketel en het fornuis',
           'Schriftelijk rapport met de bevindingen',
         ],
       },
       {
-        title: 'Herstel door een erkende vakman',
+        title: 'Herstel uitsluitend door een erkende installateur',
         paragraphs: [
-          'Gasleidingen mogen alleen door een erkend installateur worden hersteld. Met ons rapport weet die precies waar het gas ontsnapt en wat er moet gebeuren. Zo wordt het herstel snel en veilig uitgevoerd.',
+          'Gasleidingen mogen uitsluitend door een erkend installateur worden hersteld. Met ons rapport weet die specialist precies waar het gas ontsnapt en wat er moet gebeuren. Daarna adviseren wij een herhaling van de meting om te bevestigen dat het tracé dicht is.',
         ],
       },
     ],
     faqs: [
       {
-        question: 'Wat moet ik doen als ik gas ruik?',
-        answer: 'Verlaat de woning, open geen deuren of ramen als dat niet veilig is, gebruik geen schakelaars of vuur, en bel 112. Bel pas daarna een onderzoek aan.',
+        question: 'Wat moet ik doen bij een vermoeden van gaslucht?',
+        answer: 'Verlaat direct de woning, gebruik geen schakelaars, open vlam of apparatuur en bel 112 vanaf een veilige plek. De netbeheerder maakt de situatie veilig. Daarna kan een gericht onderzoek starten naar de exacte plek van het lek.',
       },
       {
-        question: 'Kunnen jullie het gaslek ook repareren?',
-        answer: 'Nee. Wij sporen het lek op. Het herstel van gasleidingen is voorbehouden aan een erkende installateur, die met ons rapport gericht kan werken.',
+        question: 'Repareren jullie het gaslek ook?',
+        answer: 'Nee. Wij sporen het lek op en leggen de bevindingen vast in een rapport. Het herstel van gasleidingen is voorbehouden aan een erkende installateur, die met dat rapport gericht kan werken.',
       },
       {
-        question: 'Is een gaslek altijd voelbaar of ruikbaar?',
-        answer: 'Nee. Gas heeft niet altijd een duidelijke geur, en kleine lekkages zijn soms pas met meetapparatuur vast te stellen.',
+        question: 'Is een gaslek altijd te ruiken of te horen?',
+        answer: 'Nee. Gas heeft niet altijd een doordringbare geur, en bij kleine lekkages op verbindingen is er geen hoorbaar sissend geluid. Meetapparatuur vindt die lekkages wél betrouwbaar.',
       },
     ],
   },
@@ -48,43 +48,43 @@ export const leidingenContent: Record<string, PageContent> = {
   waterleidingen: {
     sections: [
       {
-        title: 'Lekkende waterleidingen in de woning',
+        title: 'Drukverlies en verborgen leidingtracés',
         paragraphs: [
-          'Waterleidingen blijven vaak verborgen achter wanden, in schachten of onder vloeren. Een lek in zo’n leiding merkt u pas wanneer er vocht, een dalende waterdruk of een hogere waterrekening optreedt. Oorzaken zijn corrosie, verouderde verbindingen, koperen leidingen die na jaren gaan lekken, of schade door werkzaamheden in het pand.',
-          'Omdat de leiding onzichtbaar is, is het gissen naar de juiste plek zinloos. Een meting geeft duidelijkheid voordat er wanden of vloeren worden opengebroken.',
+          'Waterleidingen lopen achter wanden, in schachten en onder vloeren, en dat is precies wat een lekkage lastig maakt. U merkt het pas indirect: de waterdruk daalt zonder verklaring, de waterrekening stijgt of er verschijnt vocht bij een inbouwkraan of onder een plint. Oorzaken zijn onder meer corrosie, verouderde verbindingen en beschadiging door werkzaamheden in het pand.',
+          'Verhoogd waterverbruik is daarbij een signaal dat makkelijk over het hoofd wordt gezien. Wie alleen naar de vochtige plek kijkt, mist mogelijk dat de leiding al wekenlang water verliest. Een meting brengt zowel de lekplek als het tracé in kaart.',
         ],
       },
       {
-        title: 'Lokaliseren met akoestische en drukmetingen',
+        title: 'Akoestische meting en drukproef op het leidingnet',
         paragraphs: [
-          'Met akoestische meting luisteren wij naar het geluid dat water maakt wanneer het uit een leiding ontsnapt. Met drukmetingen controleren we het leidingnet op drukverlies. Samen geven deze methoden een goed beeld van het lek en de plek waar het zit.',
+          'Met akoestische apparatuur vangen wij het geluid op dat water maakt wanneer het door een kleine opening uit de leiding ontsnapt. Die meting werkt ook door tegelwerk en stucwerk heen. Met een drukproef controleren we vervolgens het leidingnet op drukverlies en bevestigen we in welke leiding het verlies zit. Samen geven die methoden een nauwkeurige aanwijzing van de lekplek.',
         ],
         bullets: [
-          'Akoestische meting van de leidingen',
-          'Drukmeting op het leidingnet',
+          'Akoestische meting langs het leidingtracé',
+          'Drukproef op koud- en warmwaterleidingen',
           'Vochtmeting rond de vermoedelijke route',
-          'Aanwijzing van de plek voor gericht herstel',
+          'Aanwijzing van de lekplek voor gericht herstel',
         ],
       },
       {
-        title: 'Gericht openen in plaats van gissen',
+        title: 'Eén opening op de juiste plek',
         paragraphs: [
-          'Met de aangewezen plek in het rapport kan een loodgieter gericht werken. Dat beperkt het aantal openingen in wanden en vloeren en houdt de kosten en de overlast laag.',
+          'Met de aangewezen plek in het rapport kan een loodgieter met één opening werken in plaats van met een wand breed breekwerk. Dat beperkt de herstelkosten, de overlast en de tijd die de reparatie in beslag neemt aanzienlijk.',
         ],
       },
     ],
     faqs: [
       {
-        question: 'Hoe merk ik dat een waterleiding lekt?',
-        answer: 'Let op een hogere waterrekening zonder duidelijke oorzaak, een dalende waterdruk, natte plekken of een muffe geur. Bij twijfel is een meting verstandig.',
+        question: 'Aan welke signalen herken ik een lekkende waterleiding?',
+        answer: 'Een hogere waterrekening zonder verklaring, dalende waterdruk, vocht bij een inbouwkraan of onder een plint, en een muffe geur in een afgesloten ruimte. Bij twijfel maakt een meting snel duidelijk of er sprake is van een lek.',
       },
       {
-        question: 'Moet de wand worden opengebroken om het lek te vinden?',
-        answer: 'Niet per se. Met akoestische en drukmetingen bepalen wij de plek vaak zonder breekwerk.',
+        question: 'Moet de wand open om het lek te vinden?',
+        answer: 'Nee, juist dat willen we voorkomen. Met akoestische meting en een drukproef bepalen wij de lekplek vrijwel altijd zonder breekwerk, zodat er alleen op de juiste plek wordt geopend voor het herstel.',
       },
       {
-        question: 'Kan een oude koperen leiding lekken?',
-        answer: 'Ja. Corrosie en verouderde verbindingen kunnen na verloop van tijd lekkages geven. Een meting laat zien of dat hier speelt.',
+        question: 'Kan een oude waterleiding zonder waarschuwing gaan lekken?',
+        answer: 'Ja. Corrosie en verouderde verbindingen kunnen na jaren plotseling lekken, vooral bij drukwissels of een temperatuurschok. Een meting laat zien of de leidingen in uw woning daar gevoelig voor zijn.',
       },
     ],
   },
@@ -92,43 +92,43 @@ export const leidingenContent: Record<string, PageContent> = {
   'verwarming-vloerverwarming': {
     sections: [
       {
-        title: 'Koude plekken en een lekkende vloerverwarming',
+        title: 'Koude plekken en een cv-druk die blijft zakken',
         paragraphs: [
-          'Koude plekken in de vloer, een dalende cv-druk of een ketel die vaker bijvult, zijn vaak signalen van een lek in de verwarming. Bij vloerverwarming is het lek onder de vloer verborgen, en is het moeilijk te zien waar het water wegloopt. Het kan gaan om een beschadigde leiding, een lekkende verbinding of een slechte afdichting bij de verdeler.',
-          'Een lekkende vloerverwarming kan ook tot vochtschade in de vloerconstructie leiden. Vroeg vaststellen van het lek beperkt die schade aanzienlijk.',
+          'Het verwarmingssysteem verradt een lekkage meestal via twee signalen: de cv-druk die steeds zakt waardoor de ketel vaker bijvult, en koude plekken in de vloer waar een leidingonderdeel warm zou moeten zijn. Bij vloerverwarming ligt het hele systeem onder de vloerafwerking, waardoor het lek verborgen blijft totdat de afwerking vochtig wordt of er schimmel ontstaat.',
+          'De oorzaak kan in een beschadigde leiding liggen, op een verbinding of bij de verdeler. Omdat het water onder druk staat en vaak warm is, tast het de vloerconstructie relatief snel aan. Vroeg lokaliseren voorkomt dat de hele vloerafwerking vervangen moet worden.',
         ],
       },
       {
-        title: 'Vinden van het lek zonder de vloer open te breken',
+        title: 'Het lek vinden zonder de vloer te breken',
         paragraphs: [
-          'Wij controleren het verwarmingssysteem op druk en lekkage en meten de vloer met vochtmeting en infrarood. Het infraroodbeeld laat zien waar de warmte ongewenst weglekt of waar vocht zich ophoopt. Zo vinden wij de plek van het lek zonder de vloer onnodig te openen.',
+          'Wij controleren het verwarmingssysteem met een drukmeting om het verlies aan te tonen. Daarna lokaliseren we de plek met infrarood en vochtmeting: een lekkende vloerverwarming geeft een herkenbaar warmtebeeld en een verhoogde vochtwaarde op de betreffende plek. Ook de verdeler en de aansluitingen nemen wij mee in de beoordeling.',
         ],
         bullets: [
           'Drukmeting op het verwarmingssysteem',
-          'Infraroodbeeld van de vloer',
+          'Infraroodbeeld van de vloer op warmteafwijkingen',
           'Vochtmeting van de vloerconstructie',
-          'Controle van de verdeler en aansluitingen',
+          'Controle van de verdeler en de aansluitingen',
         ],
       },
       {
-        title: 'Herstel met een duidelijke aanwijzing',
+        title: 'Gericht herstel met meetgegevens',
         paragraphs: [
-          'Met het rapport weet de installateur waar het lek zit en wat er nodig is. Het herstel van de installatie gebeurt door een erkend vakman; wij leveren de meetgegevens die daarvoor nodig zijn.',
+          'Met het rapport weet de installateur waar het lek zit en wat er nodig is om het te verhelpen. Het herstel van de installatie voert een erkende vakman uit; onze meetgegevens maken dat het werk gericht kan plaatsvinden op één plek in plaats van in de hele vloer.',
         ],
       },
     ],
     faqs: [
       {
-        question: 'Waarom zakt de cv-druk steeds?',
-        answer: 'Dat kan wijzen op een lek in het verwarmingssysteem. Een drukmeting en een inspectie van de leidingen geven duidelijkheid.',
+        question: 'Waarom zakt de cv-druk steeds opnieuw?',
+        answer: 'Een terugkerende lage cv-druk wijst vrijwel altijd op waterverlies ergens in het gesloten verwarmingssysteem. Een drukmeting en inspectie van de leidingen maken zichtbaar waar dat verlies zit.',
       },
       {
-        question: 'Is een vloerverwarming lekken gevaarlijk?',
-        answer: 'Het kan leiden tot vochtschade in de vloer en de ondergrond. Daarom is vroeg onderzoek verstandig.',
+        question: 'Is een lekkende vloerverwarming schadelijk voor de woning?',
+        answer: 'Ja. Het lekkende water tast de vloerconstructie, de isolatie en de afwerking aan en kan schimmel vormen. Hoe langer het doorgaat, hoe groter het herstel wordt. Vroeg onderzoek beperkt de schade.',
       },
       {
-        question: 'Moet de vloer worden opgebroken?',
-        answer: 'Niet altijd. Met meetapparatuur vinden wij vaak eerst de plek van het lek. Pas daarna wordt bepaald of gericht openen nodig is.',
+        question: 'Moet de hele vloer open om het lek te vinden?',
+        answer: 'Nee. Met infrarood en vochtmeting wijzen wij de plek aan zonder de afwerking te breken. Alleen als het herstel plaatsvindt, wordt er op de aangewezen plek geopend.',
       },
     ],
   },
@@ -136,43 +136,43 @@ export const leidingenContent: Record<string, PageContent> = {
   'sifons-afvoerleidingen': {
     sections: [
       {
-        title: 'Trage afvoer en natte kastjes',
+        title: 'Waterverlies tijdens het afvoeren',
         paragraphs: [
-          'Een trage afvoer, geurtjes uit de gootsteen of een nat kastje onder de keukenbank wijzen vaak op een lekkende sifon of een afvoer die niet goed aansluit. Die lekkages zijn klein, maar ze kunnen het hout van het kastje aantasten en vocht in de vloer of muur brengen zonder dat u het direct ziet.',
-          'Ook afvoerleidingen in de muur of vloer kunnen lekken, vaak op de verbindingen. Dat is lastig te zien, omdat het water langs de buitenkant van de leiding kan lopen.',
+          'Afvoerwater is anders dan leidingwater: het staat geen moment onder druk, maar loopt alleen weg onder zwaartekracht. Dat betekent dat een lekkage zich meestal openbaart tijdens of vlak na het afvoeren, en niet de hele dag door. Een nat plafond onder de badkamer dat vooral na het douchen vochtig is, wijst daarom vaak op de afvoer.',
+          'De gebruikelijke plekken zijn de douchegoot, de sifonaansluiting onder bad of wastafel, en de verborgen afvoerleidingen die door muur of vloer lopen. Omdat het water langs de buitenkant van de leiding kan afzakken, verschijnt de schade soms ver onder de eigenlijke lekkage.',
         ],
       },
       {
-        title: 'Onderzoek van sifon en afvoer',
+        title: 'Onderzoek van sifon, aansluitingen en afvoerroute',
         paragraphs: [
-          'Wij controleren de sifon, de aansluitingen en de afvoerleiding met vochtmeting en infrarood. Zo zien we of het water uit de sifon komt of uit de leiding in de muur. Daarna bepalen we de snelste en meest gerichte oplossing.',
+          'Wij controleren de sifon en de aansluitingen en volgen de afvoerroute door de woning met vochtmeting en infrarood. Zo bepalen we of het water bij de sifon ontsnapt, op een verbinding in de muur lekt of pas onder de vloer wegloopt. Dat onderscheid bepaalt welk vakman het herstel uitvoert en waar die moet zoeken.',
         ],
         bullets: [
-          'Controle van sifon en aansluitingen',
-          'Vochtmeting van kastjes, vloer en muur',
-          'Infraroodbeeld van de afvoerroute',
-          'Advies over vervanging of afdichting',
+          'Controle van douchegoot, sifon en aansluitingen',
+          'Onderzoek van bad- en wastafelafvoeren',
+          'Vochtmeting van kasten, vloer en muur langs de route',
+          'Infraroodbeeld van de verborgen afvoerroute',
         ],
       },
       {
-        title: 'Snel helderheid over de oorzaak',
+        title: 'Snel duidelijkheid over de juiste oplossing',
         paragraphs: [
-          'Met het rapport weet u of een nieuwe sifon volstaat of dat de afvoerleiding aanpassing nodig heeft. Dat voorkomt onnodige vervanging en houdt de schade beperkt.',
+          'Het rapport laat zien of een nieuwe sifon of vernieuwde aansluiting volstaat, of dat de verborgen afvoerleiding aan vervanging toe is. Dat voorkomt dat er meerdere keren een vakman over de vloer komt terwijl het probleem ergens anders in de route zit.',
         ],
       },
     ],
     faqs: [
       {
-        question: 'Kan een lekkende sifon veel schade geven?',
-        answer: 'Ja, vooral in kastjes en de vloer eronder. Hout kan gaan rotten en schimmel ontstaan. Vroeg vaststellen beperkt die schade.',
+        question: 'Kan een lekkende sifon grote schade veroorzaken?',
+        answer: 'Ja, vooral omdat het water elke dag opnieuw wegloopt. Kastjes onder de wastafel, de vloer eronder en het plafond bij de buren raken geleidelijk aan aangetast. Vroeg vaststellen waar het water ontsnapt beperkt de schade.',
       },
       {
-        question: 'Is een verstopping hetzelfde als een lek?',
-        answer: 'Nee. Een verstopping geeft een trage afvoer, een lek geeft vocht. Ze kunnen wel samen voorkomen, en wij controleren beide.',
+        question: 'Is een verstopping hetzelfde als een lekkage?',
+        answer: 'Nee. Een verstopping houdt het water tegen, een lekkage laat het weg waar dat niet hoort. Ze komen wel samen voor: een verstopping zet druk op de verbindingen en kan zo een lekkage veroorzaken. Wij controleren beide.',
       },
       {
-        question: 'Moet ik de afvoer in de muur laten onderzoeken?',
-        answer: 'Als het vocht niet uit de sifon lijkt te komen, is dat verstandig. Een meting laat zien of de leiding in de muur de oorzaak is.',
+        question: 'Moet de afvoerleiding in de muur worden onderzocht?',
+        answer: 'Als het vocht niet uit de sifon of de aansluiting lijkt te komen, is dat verstandig. Met vochtmeting en infrarood langs de route laten we zien of de verborgen leiding de oorzaak is.',
       },
     ],
   },
@@ -180,43 +180,43 @@ export const leidingenContent: Record<string, PageContent> = {
   'vloerleidingwerk-inspectie': {
     sections: [
       {
-        title: 'Leidingen onder de vloer',
+        title: 'Leidingen onder de vloer: verborgen maar niet onvindbaar',
         paragraphs: [
-          'Leidingen onder de vloer zijn onzichtbaar, maar een lek is dat niet. Water, gas en afvoer kunnen onder vloerafwerking door lopen, en een lekkage daar merkt u pas wanneer de vloer vochtig wordt, de afwerking loslaat of het water door een plint verschijnt. Bij oudere woningen is de kans op verouderde verbindingen groter.',
-          'Een inspectie zonder de vloer volledig open te breken is daarom waardevol. Het geeft inzicht in wat er onder de vloer gebeurt, zonder onnodige schade.',
+          'Water-, verwarmings- en afvoerleidingen lopen vaak door de vloerconstructie. Een lekkage daar merkt u pas wanneer de afwerking vochtig wordt, een plint donker aanloopt of de cv-druk daalt. Omdat het hele traject onzichtbaar is, is het zonder meting onmogelijk te zeggen waar het probleem zit, en dat maakt elke inschatting van het herstel onbetrouwbaar.',
+          'Vooral bij oudere woningen zijn de verbindingen onder de vloer kwetsbaar. Die zijn ooit met de hand aangedraaid en hebben decennia van temperatuurwissels en belasting meegemaakt. Een inspectie geeft inzicht in wat er onder de vloer gebeurt, zonder die vloer eerst te verwijderen.',
         ],
       },
       {
-        title: 'Camera en traceergas',
+        title: 'Camera en traceergas langs het leidingtraject',
         paragraphs: [
-          'Met een inspectiecamera bekijken wij de leidingroute waar mogelijk. Met traceergas kunnen we het lek in een leiding opsporen, omdat het gas via de scheur of het lek naar buiten komt en op de juiste plek kan worden gemeten. Zo krijgen we een betrouwbaar beeld van de situatie.',
+          'Wij bekijken het leidingtraject waar mogelijk met een inspectiecamera en zetten traceergas in om het lek aan te wijzen. Het gas ontsnapt door de scheur of verbinding en is boven de vloer op de juiste plek meetbaar. Daarnaast meten we het vocht in de vloer en de ondergrond om de omvang van de schade in beeld te brengen.',
         ],
         bullets: [
-          'Inspectie van de leidingroute met camera',
-          'Traceergas om het lek in de leiding te vinden',
-          'Vochtmeting van de vloer en ondergrond',
-          'Aanwijzing van de plek voor gericht herstel',
+          'Inspectie van het leidingtraject met camera',
+          'Traceergas om het lek in de leiding aan te wijzen',
+          'Vochtmeting van vloer en ondergrond',
+          'Aanwijzing van de lekplek voor gericht herstel',
         ],
       },
       {
-        title: 'Gericht herstel',
+        title: 'Lokaliseren voor gericht herstel',
         paragraphs: [
-          'Met het rapport kan een vakman gericht openen op de juiste plek, in plaats van de hele vloer te verwijderen. Dat beperkt de kosten en de overlast.',
+          'Het rapport wijst de lekplek aan, zodat de vakman op één plek opent in plaats van de hele vloerafwerking te verwijderen. Dat beperkt de herstelkosten en de overlast aanzienlijk, en maakt het verschil tussen een dag werk en een week verbouwing.',
         ],
       },
     ],
     faqs: [
       {
         question: 'Moet de hele vloer eruit om het lek te vinden?',
-        answer: 'Niet altijd. Met camera en traceergas bepalen wij vaak de plek zonder de hele vloer te verwijderen.',
+        answer: 'Nee. Met camera en traceergas wijzen wij de lekplek aan zonder de vloerafwerking te verwijderen. Er wordt alleen geopend waar het herstel plaatsvindt, op de plek die de meting aanwijst.',
       },
       {
-        question: 'Hoe merk ik dat er een lek onder de vloer is?',
-        answer: 'Let op een vochtige vloer, loszittende afwerking, een natte plint of een hogere waterrekening zonder duidelijke reden.',
+        question: 'Hoe merkt ik dat er onder de vloer lekt?',
+        answer: 'Typische signalen zijn een vochtige of warme plek in de vloer, loslatende tegels of laminaat, een donkere plint en een cv-druk of waterrekening die onverklaard verandert.',
       },
       {
-        question: 'Is traceergas veilig?',
-        answer: 'Het traceergas wordt in beperkte hoeveelheden en onder controle ingezet door onze technici, volgens de geldende veiligheidsregels. Bewoners hoeven de woning niet te verlaten.',
+        question: 'Is traceergas veilig in een bewoonde woning?',
+        answer: 'Ja. Het traceergas is onschadelijk, wordt in beperkte hoeveelheden toegediend en verlaat de woning via de lekkage zelf. U kunt tijdens de meting gewoon in de woning blijven.',
       },
     ],
   },
@@ -224,43 +224,43 @@ export const leidingenContent: Record<string, PageContent> = {
   'ontstopping-service': {
     sections: [
       {
-        title: 'Verstopping en wateroverlast',
+        title: 'Verstopping als aanleiding voor wateroverlast',
         paragraphs: [
-          'Een verstopte afvoer kan leiden tot wateroverlast in de keuken, badkamer of kelder. Vaak is het water dat blijft staan het eerste zichtbare gevolg, maar een verstopping kan ook druk op de leidingen zetten. Dat kan er op termijn toe leiden dat een verbinding lekt.',
-          'Daarom kijken wij bij een ontstopping ook meteen of er sprake is van een lek. Ontstoppen en lekdetectie gaan hier hand in hand.',
+          'Een verstopte afvoer leidt al snel tot wateroverlast: een douche die volloopt, een gootsteen die niet wegloopt of water op de keldervloer. Daarnaast zet een verstopping druk op de leidingen en de verbindingen. Juist op dat moment kan een oude verbinding gaan lekken, waardoor er naast de verstopping ook een lekkage ontstaat.',
+          'Daarom controleren wij na het ontstoppen altijd of de leiding nog water verliest. Ontstoppen en lekdetectie gaan in de praktijk vaak hand in hand, en het scheelt u een tweede afspraak.',
         ],
       },
       {
-        title: 'Ontstoppen en daarna controleren',
+        title: 'Ontstoppen, doorstromen en meten',
         paragraphs: [
-          'Wij ontstoppen de leiding met geschikte apparatuur en controleren daarna of de afvoer weer goed doorloopt. Vervolgens meten wij of er sprake is van een lek in de leiding, bijvoorbeeld door vochtmeting langs de route.',
+          'Wij ontstoppen de leiding met geschikte apparatuur en controleren daarna of het water weer vlot doorloopt. Vervolgens meten wij langs de afvoerroute of er vocht is waar dat niet hoort, bijvoorbeeld bij een verbinding die door de druk van de verstopping is gaan lekken.',
         ],
         bullets: [
           'Ontstopping van keuken-, bad- en vloerafvoeren',
-          'Controle van de doorstroming na ontstopping',
+          'Controle van de doorstroming na het ontstoppen',
           'Vochtmeting langs de afvoerroute',
-          'Advies bij een lekkende leiding',
+          'Advies bij een eventueel vastgestelde lekkage',
         ],
       },
       {
-        title: 'Eén visite, duidelijke uitkomst',
+        title: 'Eén bezoek, volledige duidelijkheid',
         paragraphs: [
-          'Door ontstoppen en lekdetectie te combineren, weet u in één bezoek of de verstopping de enige oorzaak is of dat er een lek bij komt kijken. Dat voorkomt een tweede bezoek en geeft u meteen duidelijkheid.',
+          'Door ontstoppen en controle op lekkage te combineren, weet u na één bezoek of de verstopping het enige probleem was of dat er een lekkage bij komt kijken. Dat scheelt tijd en voorkomt dat de schade ongemerkt verder groeit.',
         ],
       },
     ],
     faqs: [
       {
-        question: 'Kunnen jullie een verstopping ook echt oplossen?',
-        answer: 'Ja, wij ontstoppen de afvoer met geschikte apparatuur en controleren daarna de doorstroming.',
+        question: 'Kunnen jullie de verstopping volledig oplossen?',
+        answer: 'Ja. Wij ontstoppen de afvoer met geschikte apparatuur en controleren daarna of het water weer vlot wegloopt.',
       },
       {
-        question: 'Waarom loopt mijn afvoer steeds vol?',
-        answer: 'Een terugkerende verstopping kan wijzen op een beschadigde of verzakte leiding. Een inspectie kan de oorzaak laten zien.',
+        question: 'Waarom loopt mijn afvoer steeds opnieuw vol?',
+        answer: 'Een terugkerende verstopping kan wijzen op een beschadigde, verzakte of verkeerd aangelegde leiding. Dan helpt een inspectie van de afvoerroute om de onderliggende oorzaak te vinden.',
       },
       {
-        question: 'Is ontstoppen ook zonder lekdetectie mogelijk?',
-        answer: 'Ja. Wij kunnen alleen ontstoppen. Als er ook een lek wordt vermoed, adviseren wij om de lekdetectie daarna te laten uitvoeren.',
+        question: 'Kan ik alleen laten ontstoppen zonder lekdetectie?',
+        answer: 'Ja, dat is mogelijk. Als er daarna toch aanleiding blijft om een lekkage te vermoeden, kan het onderzoek van de leiding altijd nog worden uitgevoerd.',
       },
     ],
   },

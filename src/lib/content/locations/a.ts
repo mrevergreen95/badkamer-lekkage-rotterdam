@@ -4,28 +4,33 @@ export const locationsContentA: Record<string, PageContent> = {
   rotterdam: {
     sections: [
       {
-        title: 'Wonen en lekkages in Rotterdam',
+        title: 'Lekdetectie in elk type woning',
         paragraphs: [
-          'Rotterdam kent een grote variatie aan woningen, van negentiende-eeuwse panden in de oude wijken tot moderne nieuwbouw langs de Maas. Elk type woning vraagt om een eigen aanpak. In oudere panden zitten leidingen vaak verborgen achter wanden, terwijl in nieuwbouw de afdichting van platte daken en aansluitingen bepalend is.',
-          'Door de dichte bebouwing lopen regenwater en afvoeren in de stad vaak langs meerdere gevels. Een lek bij het ene huis kan daardoor vocht veroorzaken bij de buren. Met een gerichte meting zien wij wat het water in uw eigen pand doet, zodat de oorzaak niet wordt verward met die van de buren.',
+          'Rotterdam telt misschien wel de meest uiteenlopende woningvoorraad van Nederland. In de oude wijken staan negentiende-eeuwse panden met massaal metselwerk en leidingen die ooit met de hand zijn aangelegd, langs de Maas staan moderne appartementen met platte daken en gedeelde leidingschachten, en daartussenin decennia aan rijtjeswoningen en portieketages. Elk type brengt zijn eigen lekkageproblematiek mee.',
+          'Wij komen daarom altijd met meetapparatuur naar locatie in plaats van met een standaardoordeel. Na een korte intake bepalen we welke methode in uw woning het meest geschikt is: infrarood voor vochtpatronen, akoestische meting en drukproef voor leidingen, traceergas voor vloeren of endoscopie voor moeilijk bereikbare plekken.',
         ],
       },
       {
-        title: 'Hoe wij in Rotterdam te werk gaan',
+        title: 'Onderzoek op locatie, rapport in de hand',
         paragraphs: [
-          'Wij komen met onze meetapparatuur naar uw woning of bedrijfspand in Rotterdam. Na een korte intake bepalen we de methode: infrarood voor vochtpatronen, traceergas of ultrasone meting voor leidingen, en endoscopie voor moeilijk bereikbare plekken. Het onderzoek gebeurt zonder onnodig breekwerk.',
-          'U ontvangt een erkend rapport met bevindingen, meetresultaten en advies. Dat rapport is bruikbaar voor uw verzekeraar en voor de aannemer die het herstel uitvoert.',
+          'Het onderzoek gebeurt volledig niet-destructief, ook in oudere panden waar de afwerking waardevol is. U ontvangt een erkend rapport met de bevindingen, de meetresultaten en een advies over de vervolgstap. Dat rapport is bruikbaar voor uw verzekeraar en voor de vakman die het herstel uitvoert.',
+        ],
+        bullets: [
+          'Onderzoek bij u thuis of in uw bedrijfspand',
+          'Infrarood, vochtmeting, drukproef, traceergas en endoscopie',
+          'Ook voor badkamerlekkages en schade bij de buren',
+          'Erkend rapport bruikbaar voor uw verzekeraar',
         ],
       },
     ],
     faqs: [
       {
-        question: 'Werken jullie ook in de oude binnenstad van Rotterdam?',
-        answer: 'Ja. Ook in oudere panden meten wij zonder onnodig te slopen. De meetapparatuur kan vaak door bestaande openingen worden ingezet.',
+        question: 'Werken jullie ook in de oudere wijken van Rotterdam?',
+        answer: 'Ja. Juist in oudere panden is niet-destructief onderzoek waardevol, omdat de afwerking en constructies zorgvuldig moeten worden behandeld. De meetapparatuur werkt ook achter dik metselwerk en oude vloeren.',
       },
       {
-        question: 'Komen jullie ook voor een bedrijfspand in Rotterdam?',
-        answer: 'Ja. Wij onderzoeken zowel woningen als bedrijfspanden, zoals kantoren en winkels, en leveren een rapport dat ook zakelijk bruikbaar is.',
+        question: 'Onderzoeken jullie ook bedrijfspanden in Rotterdam?',
+        answer: 'Ja, wij onderzoeken zowel woningen als bedrijfspanden zoals kantoren, winkels en horeca. Het rapport is ook zakelijk bruikbaar, bijvoorbeeld voor de verzekeraar of het beheer.',
       },
     ],
   },
@@ -33,33 +38,33 @@ export const locationsContentA: Record<string, PageContent> = {
   schiedam: {
     sections: [
       {
-        title: 'Lekkages in Schiedamse woningen',
+        title: 'Oude rijtjeshuizen, gedeelde wanden',
         paragraphs: [
-          'In Schiedam wonen veel mensen in oudere rijtjeshuizen en portiekwoningen. In deze woningen zijn leidingen en afvoeren vaak al jaren in gebruik. Vocht in de spouwmuur, lekkende afvoeren en verouderde aansluitingen rond kozijnen komen hier regelmatig voor.',
-          'Bij rijtjeshuizen is het extra lastig om te bepalen waar het water vandaan komt, omdat wanden en daken aaneengesloten zijn. Een meting geeft dan uitsluitsel over de werkelijke route van het vocht, zodat niet de buren of het dak worden verdacht zonder dat er bewijs is.',
+          'Schiedam wordt gekenmerkt door oudere rijtjeshuizen en portiekwoningen, waarin leidingen en afvoeren soms al meer dan een halve eeuw meedraaien. Verweerde voegen, vocht in de spouwmuur en lekkende afvoeraansluitingen zijn hier de meest voorkomende oorzaken van vochtschade.',
+          'Bij aaneengesloten woningen is er een extra vraag: komt het vocht uit mijn eigen woning of uit die van de buren? Wanden en dakconstructies lopen immers door. Met vochtmeting langs de wand en infrarood van de gevel bepalen wij aan welke kant van de scheidingswand het water binnenkomt, zodat de juiste partij het herstel regelt.',
         ],
       },
       {
         title: 'Ons onderzoek in Schiedam',
         paragraphs: [
-          'Wij komen naar uw woning in Schiedam met infrarood, vochtmeting en, waar nodig, traceergas of endoscopie. Zo vinden we de bron zonder de wand of vloer onnodig te openen. Het rapport dat u ontvangt, laat zien welke herstelmethode het meest logisch is.',
+          'Wij komen met infrarood, vochtmeting en waar nodig traceergas of endoscopie naar uw woning. Het rapport laat zien waar het water binnenkomt en welke herstelmethode daarbij past, zonder dat de wand of vloer onnodig wordt geopend.',
         ],
         bullets: [
           'Vochtmeting in spouwmuur en binnenwand',
           'Infraroodbeelden van gevel en dakaansluiting',
           'Controle van afvoeren en aansluitingen',
-          'Advies over de vervolgstap',
+          'Onderzoek bij twijfel over de eigen woning of de buren',
         ],
       },
     ],
     faqs: [
       {
-        question: 'Is spouwmuurvocht in Schiedam een veelvoorkomend probleem?',
-        answer: 'Bij oudere woningen komt vocht in de spouwmuur regelmatig voor. Een infraroodonderzoek laat zien of het om de spouw, een voeg of een aansluiting gaat.',
+        question: 'Is spouwmuurvocht in Schiedam een bekend probleem?',
+        answer: 'Bij de oudere woningvoorraad komt het regelmatig voor, vooral na natte winters. Een infraroodonderzoek laat zien of het vocht uit de spouw komt, uit het voegwerk of bij een kozijnaansluiting binnenkomt.',
       },
       {
-        question: 'Kan ik een meting laten doen als ik het huis nog niet verkoop?',
-        answer: 'Ja. Een meting is ook zinvol wanneer u zelf wilt weten waar een vochtprobleem vandaan komt, zonder direct een verkoop- of herstelbeslissing te nemen.',
+        question: 'Is een meting ook zinvol als ik nog niets wil gaan doen?',
+        answer: 'Zeker. Een meting stelt vast waar het vocht vandaan komt, zodat u zelf kunt beslissen wanneer en of u het herstel aanpakt. Het rapport blijft bruikbaar als u later alsnog stappen zet.',
       },
     ],
   },
@@ -67,27 +72,27 @@ export const locationsContentA: Record<string, PageContent> = {
   vlaardingen: {
     sections: [
       {
-        title: 'Wonen in Vlaardingen en vochtproblemen',
+        title: 'Twee woningtypes, twee lekkagepatronen',
         paragraphs: [
-          'Vlaardingen kent een mix van naoorlogse woningen en nieuwbouwwijken. In de naoorlogse woningen zijn leidingen en daken vaak aan vernieuwing toe. In nieuwbouw spelen vooral de aansluitingen en de afdichting een rol. Beide typen woningen kunnen vocht vertonen, maar de oorzaak verschilt.',
-          'Bewoners en verhuurders willen snel duidelijkheid over de oorzaak van vocht, vooral wanneer er huurders of gebruikers bij betrokken zijn. Een onafhankelijk rapport helpt om die discussie objectief te beslechten.',
+          'Vlaardingen combineert naoorlogse wijken met nieuwbouw dicht aan het water. In de naoorlogse woningen zijn het vooral verouderde leidingen, afvoeren en daken die na decennia lekkages geven. In nieuwbouw speelt vrijwel altijd de afbouw: aansluitingen, afdichtingen en kitnaden die tijdens de eerste jaren doorzetten.',
+          'Die twee patronen vragen om verschillende aandacht tijdens het onderzoek, en daarom kijken wij in Vlaardingen altijd naar de leeftijd en de bouwwijze van de woning voordat wij meten. Zo voorkomt u dat een nieuw probleem wordt behandeld als veroudering, of andersom.',
         ],
       },
       {
-        title: 'Snel duidelijkheid voor bewoner en verhuurder',
+        title: 'Duidelijkheid voor bewoner en verhuurder',
         paragraphs: [
-          'Wij komen in Vlaardingen met onze meetapparatuur naar de woning en leveren een rapport met de bevindingen en het advies. Voor verhuurders is dat een heldere basis om het herstel te regelen, en voor bewoners een houvast bij de keuze van de vakman.',
+          'Bij verhuurde woningen wil iedereen dezelfde informatie: wat is de oorzaak en wat moet er gebeuren. Ons rapport levert die objectieve basis, met meetresultaten en fotodocumentatie. Voor de bewoner is het houvast bij het aanpakken van de klacht, voor de verhuurder een onderbouwing van het herstel.',
         ],
       },
     ],
     faqs: [
       {
-        question: 'Kan een rapport gebruikt worden bij een geschil met een verhuurder?',
-        answer: 'Het rapport beschrijft wat er is gemeten en wat de oorzaak lijkt. Hoe dat in een geschil wordt gewogen, hangt af van de situatie en van juridisch advies.',
+        question: 'Kan het rapport gebruikt worden bij een vraag van de verhuurder?',
+        answer: 'Het rapport beschrijft wat er is gemeten en wat de oorzaak waarschijnlijk is. Voor bewoners en verhuurders is dat een gedeelde, feitelijke basis om het herstel te bespreken en te plannen.',
       },
       {
-        question: 'Hoe snel kunnen jullie in Vlaardingen komen?',
-        answer: 'Wij proberen snel ter plaatse te zijn. Bij een actief lek adviseren wij de watertoevoer af te sluiten totdat wij er zijn.',
+        question: 'Hoe snel kunnen jullie in Vlaardingen ter plaatse zijn?',
+        answer: 'Wij streven ernaar snel te komen, meestal binnen 24 uur na uw melding. Bij een actieve lekkage adviseren wij om de watertoevoer af te sluiten tot wij er zijn.',
       },
     ],
   },
@@ -95,33 +100,33 @@ export const locationsContentA: Record<string, PageContent> = {
   spijkenisse: {
     sections: [
       {
-        title: 'Eengezinswoningen en appartementen in Spijkenisse',
+        title: 'Appartementen in VvE-verband en gezinswoningen',
         paragraphs: [
-          'In Spijkenisse werken wij veel met eengezinswoningen en appartementen. Bij appartementen in VvE-verband is de lekkage vaak lastig te plaatsen, omdat leidingen en gevels door meerdere eigenaren worden gedeeld. Een onafhankelijk rapport helpt om de oorzaak vast te stellen voordat er gezamenlijke besluiten worden genomen.',
-          'Bij eengezinswoningen gaat het vaker om afvoeren, dakgoten en aansluitingen bij uitbouwen. Ook daar is een meting de snelste manier om de bron te vinden zonder breekwerk.',
+          'In Spijkenisse werken wij veel voor twee doelgroepen. De eerste zijn appartementen in VvE-verband, waar leidingen, gevels en daken door meerdere eigenaren worden gedeeld. Wanneer daar een lekkage verschijnt, is het vaak onduidelijk wie verantwoordelijk is. Onafhankelijk onderzoek met een erkend rapport brengt daar helderheid in voordat de vergadering over het herstel besluit.',
+          'De tweede groep zijn eengezinswoningen, waar de vragen vooral gaan over afvoeren, dakgoten en de aansluitingen van uitbouwen. Ook daar is een meting de snelste route naar de bron, zonder dat er eerst breed wordt opengebroken.',
         ],
       },
       {
-        title: 'Onafhankelijk onderzoek voor VvE en eigenaar',
+        title: 'Eén rapport voor iedereen aan tafel',
         paragraphs: [
-          'Wij bekijken de situatie in Spijkenisse objectief en leggen de bevindingen vast in een rapport. Zo kunnen VvE-leden, eigenaren en verzekeraars dezelfde informatie gebruiken bij de vervolgstap. Het rapport is zo opgesteld dat het bij een gezamenlijke beslissing goed bruikbaar is.',
+          'Wij leggen de bevindingen objectief vast, met meetresultaten en fotodocumentatie die voor VvE-leden, eigenaren en verzekeraars begrijpelijk en bruikbaar zijn. Bij een gezamenlijke besluitvorming helpt dat om snel tot de juiste aanpak te komen.',
         ],
         bullets: [
           'Onderzoek van gedeelde leidingen en gevels',
           'Meting van eengezinswoningen en uitbouwen',
-          'Heldere bevindingen voor de VvE-vergadering',
+          'Heldere bevindingen bruikbaar in de VvE-vergadering',
           'Advies over de vervolgstap',
         ],
       },
     ],
     faqs: [
       {
-        question: 'Kunnen wij als VvE een onderzoek aanvragen?',
-        answer: 'Ja. Een VvE kan een onderzoek laten uitvoeren om de oorzaak van een gemeenschappelijk probleem vast te stellen.',
+        question: 'Kan onze VvE zelf een onderzoek aanvragen?',
+        answer: 'Ja. Een VvE kan een onderzoek laten uitvoeren naar een lekkage in een gemeenschappelijk deel, zoals de gevel, het dak of de leidingschacht. Wij leveren een rapport dat in de vergadering is te gebruiken.',
       },
       {
-        question: 'Werken jullie ook voor een eengezinswoning in een nieuwbouwwijk?',
-        answer: 'Ja. Ook in nieuwbouw meten wij waar het water binnenkomt, bijvoorbeeld bij aansluitingen of afdichtingen.',
+        question: 'Werken jullie ook in nieuwbouwwijken in Spijkenisse?',
+        answer: 'Ja. Ook in nieuwbouw meten wij waar het water binnenkomt. Daar zit de oorzaak vaker bij aansluitingen en afdichtingen dan bij veroudering.',
       },
     ],
   },
@@ -131,25 +136,25 @@ export const locationsContentA: Record<string, PageContent> = {
       {
         title: 'Woningen uit de jaren zestig en zeventig',
         paragraphs: [
-          'In Capelle aan den IJssel staan veel woningen uit de jaren zestig en zeventig. Bij deze panden zijn leidingen, afvoeren en platte daken vaak aan vervanging toe. Verborgen lekkages komen hier daardoor relatief vaak voor, zeker wanneer de oorspronkelijke materialen al lang in gebruik zijn.',
-          'Vocht langs kozijnen, in de badkamer of op de zolder is een herkenbaar patroon in deze woningen. De oorzaak is niet altijd dezelfde, daarom is een meting belangrijk voordat er wordt gekozen voor een herstelmethode.',
+          'Capelle aan den IJssel heeft een grote voorraad woningen uit de jaren zestig en zeventig. In die periode werden waterleidingen, afvoeren en platte daken aangelegd die inmiddels alle aan vervanging toe zijn of geweest zijn. Verborgen lekkages horen daarom bij het normale beeld van deze woningtypen.',
+          'Herkenbaar is het patroon: vocht langs de kozijnen, een badkamer die aan de onderkant nat wordt of een zoldering die bij regen verkleurt. De oorzaak verschilt per woning, ook al lijkt het signaal hetzelfde. Meting maakt duidelijk of het aan de leidingen, het dak of de aansluitingen ligt.',
         ],
       },
       {
         title: 'Gericht onderzoek in uw woning',
         paragraphs: [
-          'Wij komen naar uw woning in Capelle aan den IJssel en onderzoeken de situatie met infrarood, vochtmeting en drukmeting. Het rapport laat zien welke leidingen, dakdelen of aansluitingen aandacht nodig hebben, zodat herstel gericht kan plaatsvinden.',
+          'Wij onderzoeken de situatie met infrarood, vochtmeting en drukmeting en benoemen in het rapport welke leidingen, dakdelen of aansluitingen aandacht nodig hebben. Daarmee kan het herstel gericht worden uitgevoerd op de plek die de meting aanwijst.',
         ],
       },
     ],
     faqs: [
       {
-        question: 'Is een lekkage in een woning uit deze periode altijd het dak?',
-        answer: 'Nee. Vaak ligt de oorzaak bij leidingen, afvoeren of aansluitingen. Een meting bepaalt welk deel van de woning het water doorlaat.',
+        question: 'Is de lekkage in zo\u2019n woning altijd het dak?',
+        answer: 'Nee, hoewel het platte dak in deze woningen vaak een verdachte is. Vaak ligt de oorzaak bij leidingen, afvoeren of de aansluitingen. De meting bepaalt welk onderdeel van de woning het water doorlaat.',
       },
       {
         question: 'Helpt een meting ook bij een plat dak?',
-        answer: 'Ja. Met infrarood en vochtmeting zien wij waar het water in de dakconstructie zit en of de naden of het membraan het probleem zijn.',
+        answer: 'Ja. Met infrarood en vochtmeting zien wij waar het vocht in de dakconstructie zit en of de naden of het membraan de oorzaak zijn. Dat maakt de opdracht voor de dakdekker gericht.',
       },
     ],
   },
@@ -157,16 +162,16 @@ export const locationsContentA: Record<string, PageContent> = {
   ridderkerk: {
     sections: [
       {
-        title: 'Vochtproblemen in Ridderkerk',
+        title: 'Ruime woningen met kruipruimte en kelder',
         paragraphs: [
-          'Ridderkerk combineert dorpse woonwijken met ruime vrijstaande woningen. In zulke woningen zijn kruipruimtes en kelders vaak groter, en vocht kan daar lang onopgemerkt blijven. Ook vrijstaande woningen hebben veel aansluitingen en dakranden, en elk daarvan is een mogelijke instroompunt.',
-          'Vochtproblemen in kruipruimtes en kelders vragen om een zorgvuldige aanpak. Wij zoeken eerst naar de oorzaak in de constructie en de afwatering, zodat het herstel doelgericht is en niet alleen het symptoom aanpakt.',
+          'Ridderkerk telt naast dorpse woonwijken veel ruime, vrijstaande woningen. Die bieden wooncomfort, maar ook meer ruimte waar vocht onopgemerkt kan blijven: een grote kruipruimte, een kelderruimte en veel meters dakrand en aansluiting. Vooral onder de vloer kan een lekkage maandenlang doorgaan voordat het signaal boven bereikt.',
+          'Daarom kijken wij in Ridderkerk niet alleen naar het zichtbare vlak waar de vochtplek zit, maar ook naar wat eronder en erachter ligt. Kruipruimte, afwatering en aansluitingen worden meegenomen in de beoordeling, zodat het herstel de oorzaak aanpakt in plaats van het symptoom.',
         ],
       },
       {
-        title: 'Zorgvuldig onderzoek voor uw woning',
+        title: 'Zorgvuldig onderzoek van constructie en afwatering',
         paragraphs: [
-          'In Ridderkerk onderzoeken wij de kruipruimte, kelder en aansluitingen met vochtmeting en infrarood. Het rapport beschrijft waar het vocht vandaan komt en welke maatregelen het meeste effect hebben.',
+          'Wij onderzoeken de kruipruimte, kelder en aansluitingen met vochtmeting en infrarood. Het rapport beschrijft waar het vocht vandaan komt en welke maatregelen het meeste effect hebben, van het verbeteren van de afwatering tot gericht herstel van een leidingdeel.',
         ],
         bullets: [
           'Vochtmeting in kruipruimte en kelder',
@@ -178,12 +183,12 @@ export const locationsContentA: Record<string, PageContent> = {
     ],
     faqs: [
       {
-        question: 'Hoe herken ik vocht in de kruipruimte?',
-        answer: 'Let op een muffe geur, natte plekken op de vloer van de kruipruimte, of schimmel aan het houtwerk. Een meting geeft duidelijkheid over de oorzaak.',
+        question: 'Hoe merk ik vocht in de kruipruimte?',
+        answer: 'Meestal indirect: een muffe geur in de woning, een vloer die koud of vochtig aanvoelt, schimmel langs plinten of houtwerk dat aangetast is. Een meting in de kruipruimte maakt duidelijk wat de oorzaak is.',
       },
       {
-        question: 'Komen jullie ook bij vrijstaande woningen buiten het dorp?',
-        answer: 'Ja. Wij komen ook in de omliggende wijken en op het platteland. Neem contact op om de mogelijkheden te bespreken.',
+        question: 'Komen jullie ook buiten de kern van Ridderkerk?',
+        answer: 'Ja, wij komen in de omliggende wijken en het buitengebied. Neem contact op, dan bespreken we de mogelijkheden voor uw locatie.',
       },
     ],
   },
@@ -191,27 +196,27 @@ export const locationsContentA: Record<string, PageContent> = {
   barendrecht: {
     sections: [
       {
-        title: 'Gezinswoningen met tuin en aanbouw',
+        title: 'Uitbouwen, dakgoten en de overgangen daartussen',
         paragraphs: [
-          'In Barendrecht vinden wij vooral gezinswoningen met tuinen en aanbouwen. Bij deze woningen zijn de aansluitingen tussen het hoofdgebouw en de uitbouw een kwetsbaar punt. Ook dakgoten en hemelwaterafvoeren spelen een rol, vooral wanneer ze na een periode van regen overlopen.',
-          'Lekkages bij uitbouwen worden vaak verward met een probleem in de gevel. Een meting laat zien of het water via de aansluiting, de dakrand of de afvoer naar binnen komt.',
+          'In Barendrecht onderzoeken wij vooral gezinswoningen met tuin en aanbouw. Bij die woningen is de overgang van het hoofdgebouw naar de uitbouw klassiek het zwakke punt: daar komen twee bouwdelen met eigen materiaal en eigen zakking samen. Regenwater vindt daar al snel een weg naar binnen, vaak jaren na de bouw of verbouwing.',
+          'Ook dakgoten en hemelwaterafvoeren spelen een rol, vooral in de natte maanden. Een goot die overloopt laat het water langs de gevel zakken, waar het via de aansluiting met de uitbouw de woning in trekt. De vochtplek binnenin zit daardoor soms ver van de goot die de oorzaak is.',
         ],
       },
       {
-        title: 'Duidelijkheid bij uitbouwen en dakgoten',
+        title: 'Gericht meten aan aansluiting en dakrand',
         paragraphs: [
-          'Wij komen naar uw woning in Barendrecht en controleren de aansluitingen, goten en afvoeren met infrarood en vochtmeting. Het rapport laat zien welke plek het water doorlaat, zodat de herstelling gericht kan worden uitgevoerd.',
+          'Wij controleren de aansluitingen, goten en afvoeren met infrarood en vochtmeting en benoemen in het rapport welke plek het water doorlaat. Daardoor kan de uitvoerder gericht werken aan de aansluiting of de goot in plaats van aan de hele gevel.',
         ],
       },
     ],
     faqs: [
       {
         question: 'Lekt mijn uitbouw of is het de gevel?',
-        answer: 'Dat is vaak lastig te zien. Een meting van de aansluiting en de dakrand geeft een helder antwoord.',
+        answer: 'Dat is van buitenaf lastig te zien, want de overgang tussen beide zit verborgen achter kit en aansluitprofielen. Een meting van de aansluiting en de dakrand geeft een helder antwoord.',
       },
       {
-        question: 'Kan een verstopte dakgoot tot schade leiden?',
-        answer: 'Ja. Een overlopende goot zet water langs de gevel en kan vocht naar binnen brengen. Een meting laat zien of de goot de oorzaak is.',
+        question: 'Kan een verstopte dakgoot schade aan de woning geven?',
+        answer: 'Ja. Een overlopende goot voert water langs de gevel en kan het via voegen en aansluitingen naar binnen brengen. Een meting laat zien of de goot de oorzaak is of dat er meer speelt.',
       },
     ],
   },

@@ -6,6 +6,7 @@ import UspBar from '@/components/home/UspBar.astro';
 import StopSection from '@/components/home/StopSection.astro';
 import MethodsSection from '@/components/home/MethodsSection.astro';
 import InsuranceSection from '@/components/home/InsuranceSection.astro';
+import BathroomSignalsSection from '@/components/home/BathroomSignalsSection.astro';
 import { getCollection } from 'astro:content';
 import { specializations, serviceCategories, services, locations, company } from '@/lib/data';
 
@@ -51,9 +52,9 @@ const mapPins = [
 ---
 
 <Layout
-  title={`${company.name} | Lekdetectie zonder onnodig breekwerk`}
-  description="Non-destructieve lekdetectie in Rotterdam en omgeving. Vast tarief van €395,- excl. btw, inclusief erkend verzekeringsrapport. Snel advies, duidelijke bevindingen."
-  keywords="lekdetectie rotterdam, lekkage opsporen, lekdetectie, vochtmeting, erkend lekdetectierapport, lekkage zonder breekwerk"
+  title={`Badkamerlekkage Rotterdam | Lekdetectie aan huis`}
+  description="Vocht onder de douche of een nat plafond bij de buren? Laat uw badkamerlekkage in Rotterdam onderzoeken. Wijs de plek aan en vraag lekdetectie aan."
+  keywords="badkamerlekkage rotterdam, badkamer lekkage rotterdam, lekkage douche opsporen, lekdetectie badkamer, lekkage achter tegels, lekdetectie rotterdam"
 >
   <Hero />
   <UspBar />
@@ -62,11 +63,13 @@ const mapPins = [
   <MethodsSection />
   <InsuranceSection />
 
+  <BathroomSignalsSection />
+
   <section class="bg-brand-tint/50 py-20">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
       <div class="mx-auto max-w-2xl text-center">
         <span class="text-xs font-bold uppercase tracking-wider text-brand-primary">Specialisaties</span>
-        <h2 class="mt-3 text-3xl font-extrabold leading-[1.2] text-ink sm:text-4xl">Waar we het vaakst voor worden ingeschakeld</h2>
+        <h2 class="mt-3 text-3xl font-extrabold leading-[1.2] text-ink sm:text-4xl">Onze specialisaties</h2>
       </div>
       <div class="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {specializations.map((item) => (
@@ -94,7 +97,7 @@ const mapPins = [
       <div class="mx-auto max-w-2xl text-center">
         <span class="text-xs font-bold uppercase tracking-wider text-brand-primary">Diensten</span>
         <h2 class="mt-3 text-3xl font-extrabold leading-[1.2] text-ink sm:text-4xl">Alle lekdetectie-diensten</h2>
-        <p class="mt-4 text-base leading-relaxed text-ink-muted">Van een natte kelder tot een lekkende dakgoot: kies de dienst die bij uw situatie past.</p>
+        <p class="mt-4 text-base leading-relaxed text-ink-muted">Van een badkamerlekkage tot een lekkende dakgoot: kies de dienst die bij uw situatie past.</p>
       </div>
       <div class="mt-12 flex flex-col gap-12">
         {servicesByCategory.map((category) => (
@@ -129,7 +132,7 @@ const mapPins = [
       <div class="mx-auto max-w-2xl text-center">
         <span class="text-xs font-bold uppercase tracking-wider text-brand-primary">Werkgebied</span>
         <h2 class="mt-3 text-3xl font-extrabold leading-[1.2] text-ink sm:text-4xl">Actief in <span class="text-brand-primary">Rotterdam</span> en omgeving</h2>
-        <p class="mt-4 text-base leading-relaxed text-ink-muted">Wij komen naar u toe in heel Rijnmond en daarbuiten. Kies uw plaats voor meer informatie.</p>
+        <p class="mt-4 text-base leading-relaxed text-ink-muted">Wij komen naar u toe in heel Rijnmond en daarbuiten, voor badkamerlekkages en alle andere vormen van lekkageonderzoek. Kies uw plaats voor meer informatie.</p>
       </div>
 
       <div class="mt-12 grid grid-cols-1 items-stretch gap-10 lg:grid-cols-12">
@@ -152,9 +155,9 @@ const mapPins = [
               <path d="M 2 62 C 18 56, 30 64, 46 60 S 74 50, 98 56" fill="none" stroke="#bfdbfe" stroke-width="2.4" opacity="0.7" />
               <path d="M 20 2 C 26 20, 30 40, 44 52 S 68 72, 74 98" fill="none" stroke="#dbeafe" stroke-width="1.6" opacity="0.6" />
               <path d="M 50 0 C 50 18, 48 36, 50 52" fill="none" stroke="#cbd5e1" stroke-width="0.8" stroke-dasharray="3 2" opacity="0.6" />
-              <circle cx="50" cy="50" r="20" fill="none" stroke="#0B2447" stroke-width="0.3" stroke-dasharray="1.5 1.5" opacity="0.35" />
-              <circle cx="50" cy="50" r="34" fill="none" stroke="#0B2447" stroke-width="0.3" stroke-dasharray="1.5 1.5" opacity="0.25" />
-              <circle cx="50" cy="50" r="46" fill="none" stroke="#0B2447" stroke-width="0.3" stroke-dasharray="1.5 1.5" opacity="0.18" />
+              <circle cx="50" cy="50" r="20" fill="none" stroke="#09394B" stroke-width="0.3" stroke-dasharray="1.5 1.5" opacity="0.35" />
+              <circle cx="50" cy="50" r="34" fill="none" stroke="#09394B" stroke-width="0.3" stroke-dasharray="1.5 1.5" opacity="0.25" />
+              <circle cx="50" cy="50" r="46" fill="none" stroke="#09394B" stroke-width="0.3" stroke-dasharray="1.5 1.5" opacity="0.18" />
               <text x="88" y="8" text-anchor="end" font-size="3" font-weight="700" letter-spacing="0.5" fill="#94a3b8">REGIO ZUID-HOLLAND</text>
             </svg>
             <div class="absolute inset-0" data-wg-pins>
@@ -271,7 +274,7 @@ const mapPins = [
   }
 
   .wg-pin.is-highlighted .wg-tag {
-    background: #0B2447;
+    background: #09394B;
     color: #fff;
   }
 </style>
