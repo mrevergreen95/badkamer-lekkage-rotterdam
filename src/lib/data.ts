@@ -18,7 +18,6 @@ export const company = {
   reviewUrl: '',
   portalUrl: portalUrls[0],
   portalUrls,
-  address: 'Zwaanshals',
   postalCode: '3036 KM',
   city: 'Rotterdam',
   region: 'Zuid-Holland',
