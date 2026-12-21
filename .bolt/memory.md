@@ -1,39 +1,46 @@
-# Project Memory — Lekkage Opsporen Rotterdam
+# Project Memory — Badkamer Lekkage Rotterdam
 
-## Centrale websiteconfiguratie
+## Merkidentiteit (actueel, overschrijft eerdere merkinformatie)
 
-- `src/config/site.mjs` is de centrale websiteconfiguratie:
-  - domain: https://www.lekkage-opsporen-rotterdam.nl
-  - clientId: lekkage-opsporen-rotterdam
-  - companyName: Lekkage Opsporen Rotterdam
-  - publicEmail: info@lekkage-opsporen-rotterdam.nl
-  - portalUrl/portalUrls: https://lekdetectie.leadswebdashagency.nl/api/leads
-  - wordmarkBreakAfter: 2 (regelverdeling van het dynamische woordmerk)
-- `company.name` wordt opgehaald uit `siteConfig.companyName` (in `src/lib/data.ts`).
-- Het woordmerk in `Logo.astro` wordt dynamisch opgebouwd vanuit de bedrijfsnaam; `wordmarkBreakAfter` bepaalt na hoeveel woorden de naam wordt afgebroken. Zonder geldig breekpunt staat de volledige naam op één regel. Het aria-label is `"{company.name}, naar de homepage"`.
-- Bij duplicatie van dit project alleen `src/config/site.mjs` aanpassen; bedrijfsnaam, logo, SEO, sitemap en leadrouting volgen automatisch.
+- Bedrijfsnaam: **Badkamer Lekkage Rotterdam**
+- Productiedomein: **https://www.badkamer-lekkage-rotterdam.nl**
+- Client ID: **badkamer-lekkage-rotterdam**
+- Publiek e-mailadres (alleen zichtbaar contactlabel voor de berichtenpopup): info@badkamer-lekkage-rotterdam.nl
+- `leadEmail` blijft `''` (e-mailnotificaties uitgeschakeld)
 
-## Dynamische domeininstellingen en SEO
+## Vaste blueprintregels (hoogste prioriteit)
 
-- Alle websitegebonden SEO-instellingen gebruiken de centrale domeinconfiguratie.
-- Dynamische canonical-generator in `Layout.astro`: `const canonical = new URL(Astro.url.pathname, Astro.site || Astro.url).href;` — self-referencing canonical op iedere pagina.
-- OG-URL, og:image, Twitter Card, Schema.org LocalBusiness (@id, url), BreadcrumbList en BlogPosting volgen `company.domain`.
-- SEO-titels en meta descriptions in alle pagina's zijn dynamische Astro-expressies met `company.name` (bijv. `title={`Contact | ${company.name}`}`); "Rotterdam" blijft de vaste geografische aanduiding in lokale teksten.
-- Sitemap via `src/pages/sitemap.xml.ts` op basis van `company.domain`; robots.txt dynamisch via `src/pages/robots.txt.ts` naar `${siteConfig.domain}/sitemap.xml` (geen statisch bestand meer).
+- De oorspronkelijke conversiearchitectuur en de **interactieve woningconfigurator** zijn vaste onderdelen van deze website.
+- **LeadForm.astro, lead.ts, photo.ts, contact-storage.ts, ContactMessageModal.astro, WhatsAppModal.astro, MobileCallBar.astro en ChatWidget.astro** blijven byte voor byte intact.
+- De map **public/triage/** met alle acht WebP-afbeeldingen blijft volledig intact (huis-isometrisch, huis-doorsnede, badkamer, cv-ketel, dak, kelder, keuken, plafond).
+- Alle **tien hotspots** blijven behouden: Dak, Cv-ketel, Slaapkamer, Muur, Badkamer, Plafond, Woonkamer, Keuken, Vloer, Kruipruimte — inclusief alle SVG-polygonen, coördinaten, schaalberekeningen en labels.
+- Formulierflow blijft: Probleem → Pand → Urgentie → Contact, met preselectMap en `preselect={service.slug}` op dienstenpagina's.
 
-## Centrale dashboardbestemming en leadherkenning
+## Commerciële positionering
 
-- Alle aanvraagtypen (intake, configurator, whatsapp, contact, contact_bericht, review) gebruiken de gedeelde `sendLead`-functie in `src/lib/lead.ts`.
-- Payloadstructuur: eerst `...fields`, daarna vaste metadata en routeringsvelden — centrale routeringsinstellingen hebben altijd voorrang op formuliergegevens. Precies één definitie van `ontvanger_email: company.leadEmail`.
-- Het optionele e-mailadres van de bezoeker wordt uitsluitend als klantgegeven in het veld `email` meegestuurd.
-- Alle websites binnen dit project gebruiken het centrale lekdetectiedashboard: https://lekdetectie.leadswebdashagency.nl/api/leads
-- De bronwebsite wordt automatisch herkend via `bron_site` en `site_domain` (window.location.hostname); `source_url` bevat de exacte pagina.
-- E-mailnotificaties staan uitgeschakeld: `leadEmail: ''` en `email_notifications_enabled: false`. Telegram-notificatie en dashboardregistratie blijven actief.
-- De Cloudflare Worker (company.webhook) verzorgt de centrale leadverwerking; één Worker-verzoek per formulierverzending.
-- Contactberichten verlopen via de bestaande berichtenpopup (`ContactMessageModal.astro`, triggers via `data-contact-message="true"`).
+- Primair: **badkamerlekkage** in Rotterdam (zoekintentie: badkamerlekkage opsporen, lekkende douche, vocht achter tegels, schade bij benedenburen).
+- Breed: volledige lekdetectiedienstverlening — 24 dienstenpagina's in 4 categorieën, 15 locatiepagina's.
+- Badkamer staat vooraan in de specialisaties; de volledige woning blijft het centrale aanvraagmechanisme.
+- Extra homepagesectie: "Wanneer wordt de plek nat?" (drie interactieve details-elementen, CTA naar `#woningcheck`).
 
-## Behouden architectuur
+## Kleurconfiguratie (tailwind.config.mjs)
 
-- De bestaande interactieve woningconfigurator (hotspots, leadformulierstappen, fotouploads) vormt de technische basis voor toekomstige specialistische configuratoren.
-- WhatsApp-popup, telefoonknoppen, spoedfunctionaliteit en contactopslag ongewijzigd.
-- 24 diensten, 15 locaties en de blogarchitectuur blijven staan; build levert 47 pagina's.
+- brand.primary `#09394B`, brand.primary-dark `#062B3A`, brand.dark `#041F2A`, brand.deep `#072D3B`, brand.tint `#E9F7FA`
+- Helderturquoise accent op donker: `#54E5D2` (accent.DEFAULT)
+- Donkerturquoise knopkleur: `#006D70` (accent.button), hover `#005A60` (accent.dark)
+- Lichte accentvlakken: `#E2FAF6` (accent.tint), bodytekst `#142F3A` (ink), secundair `#526A75` (ink.muted)
+- WhatsApp-, spoed-, succes- en foutkleuren ongewijzigd
+
+## Centrale configuratie
+
+- `src/config/site.mjs`: domain, clientId, companyName, publicEmail, portalUrl, portalUrls
+- Dashboardbestemming: `https://lekdetectie.leadswebdashagency.nl/api/leads`
+- Bestaande Worker-integratie (webdash-lead-router), Telegram-koppeling, WhatsApp-integratie en berichtenpopup ongewijzigd
+- E-mailnotificaties uitgeschakeld; leadvelden bron_site/site_domain/source_url blijven window-gebaseerd
+
+## SEO-architectuur
+
+- Dynamische canonical via `Astro.site || Astro.url`; sitemap en robots.txt genereren met het nieuwe domein
+- Per slug unieke `seoTitle` en `seoDescription` in `serviceSeo` / `locationSeo` (src/lib/data.ts)
+- 47 sitemap-URL's: 7 vaste pagina's, 24 diensten, 15 locaties, 1 blogartikel
+- Huisstijl in Logo.astro en favicon.svg: donker oceaanblauw `#09394B` met turquoisedruppel `#54E5D2`
